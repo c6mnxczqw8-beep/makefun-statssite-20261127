@@ -1,0 +1,48 @@
+/* Japan in Numbers: a clean, official-statistics look — white
+   paper, ink text, one indigo accent, generous tables. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: #1d2433; background: #f4f5f8;
+  font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+  line-height: 1.55;
+}
+header {
+  background: #16225c; color: #fff; padding: 14px 20px;
+  display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: baseline;
+}
+.brand { color: #fff; font-weight: 800; font-size: 1.25rem; text-decoration: none; letter-spacing: .02em; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+nav a { color: #c6cdea; text-decoration: none; font-size: .95rem; padding: 2px 4px; }
+nav a.on { color: #fff; border-bottom: 2px solid #e8b4cd; }
+main { max-width: 880px; margin: 0 auto; padding: 22px 20px 40px; background: #fff; min-height: 70vh; }
+footer { max-width: 880px; margin: 0 auto; padding: 14px 20px 30px; color: #6a7285; font-size: .85rem; }
+h1 { font-size: 1.9rem; margin: .2em 0 .3em; }
+h2 { font-size: 1.25rem; margin: 1.4em 0 .4em; border-bottom: 2px solid #d9dce4; padding-bottom: 4px; }
+.lede { font-size: 1.06rem; color: #333c52; }
+.src { color: #6a7285; font-size: .85rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 16px 0; }
+.card { border: 1px solid #d9dce4; border-top: 4px solid #2b4acb; border-radius: 8px; padding: 12px 14px; background: #fbfcfe; }
+.card-label { font-size: .85rem; color: #6a7285; text-transform: uppercase; letter-spacing: .06em; }
+.card-value { font-size: 1.65rem; font-weight: 800; margin: 2px 0; }
+.card-note { font-size: .85rem; color: #6a7285; }
+.chart { width: 100%; height: auto; display: block; margin: 8px 0; }
+.chart .cv { font-size: 12.5px; fill: #333c52; font-weight: 600; }
+.chart .cl { font-size: 12.5px; fill: #6a7285; }
+.donut { max-width: 260px; }
+.split { display: flex; gap: 26px; align-items: flex-start; flex-wrap: wrap; }
+table { border-collapse: collapse; margin: 10px 0; min-width: 300px; }
+th, td { border: 1px solid #d9dce4; padding: 6px 12px; text-align: left; }
+th { background: #eef0f7; }
+td:nth-child(2), td:nth-child(3), td:nth-child(4) { text-align: right; font-variant-numeric: tabular-nums; }
+.links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.links a { border: 1px solid #d9dce4; border-radius: 8px; padding: 12px 14px; text-decoration: none; color: #1d2433; display: flex; flex-direction: column; gap: 2px; }
+.links a:hover { border-color: #2b4acb; }
+.links span { color: #6a7285; font-size: .9rem; }
+.toggle, .filter { display: block; margin: 10px 0; font-size: .95rem; }
+.filter input { padding: 6px 9px; border: 1px solid #b9bfce; border-radius: 6px; font-size: .95rem; width: min(320px, 80%); }
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .card-value { font-size: 1.35rem; }
+  main { padding: 16px 14px 30px; }
+  table { min-width: 0; width: 100%; }
+}
